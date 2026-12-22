@@ -104,10 +104,15 @@ The repository will be organized as the project develops.
 
 students-resource-sharing-platform/
 │
+
 ├── README.md
+
 ├── frontend/
+
 ├── backend/
+
 ├── docs/
+
 └── .gitignore
 
 9. Contribution
@@ -131,6 +136,8 @@ The team is organizing requirements, creating the Product Backlog, and preparing
 
 
 Developed by: Adonay B/meskel
+
 Institution: KUA University
+
 Project: Students Resource Sharing Platform
 Methodology: Agile Scrum
