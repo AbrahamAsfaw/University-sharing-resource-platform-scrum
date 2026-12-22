@@ -30,7 +30,6 @@ The project follows the Agile Scrum framework, with team members organized into 
 Product Owner (PO)
 
 - Name: [Abraham Asfaw]
-- GitHub Username: [Username]
 - Responsibilities:
   - Define and communicate the Product Goal.
   - Manage and prioritize the Product Backlog.
@@ -40,7 +39,6 @@ Product Owner (PO)
 Scrum Master (SM)
 
 - Name: [Afomia Simenew]
-- GitHub Username: [Username]
 - Responsibilities:
   - Facilitate Scrum events and activities.
   - Support effective team collaboration.
@@ -49,8 +47,8 @@ Scrum Master (SM)
 
 Development Team 1 – User Management
 
-- [Member 1 – GitHub Username]
-- [Member 2 – GitHub Username]
+- [Member 1 – Abraham Asfaw]
+- [Member 2 – Ali Gimour]
 
 Responsibilities:
 
@@ -60,8 +58,9 @@ Responsibilities:
 
 Development Team 2 – Resource Management
 
-- [Member 1 – GitHub Username]
-- [Member 2 – GitHub Username]
+- [Member 1 – Adonay B/Meskel]
+- [Member 2 – Afomia Simenew]
+- [Member 3 – Efrem Welu]
 
 Responsibilities:
 
