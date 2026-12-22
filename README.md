@@ -47,8 +47,8 @@ Scrum Master (SM)
 
 Development Team 1 – User Management
 
-- [Member 1 – Abraham Asfaw]
-- [Member 2 – Ali Gimour]
+- [Member 1 – Ali Gimour]
+- [Member 2 – Abraham Asfaw]
 
 Responsibilities:
 
