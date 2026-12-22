@@ -102,18 +102,17 @@ Additional features and improvements may be introduced in subsequent development
 The repository will be organized as the project develops.
 
 students-resource-sharing-platform/
-
-│
-
-├── README.md
-
-├── frontend/
-
-├── backend/
-
-├── docs/
-
-└── .gitignore
+├── README.md                  # Product Goal, Project Scope, Scrum Team Roles & Sprint Overview
+├── auth/                      # Module 1: Account Authentication (Dev Team 1: AB, A)
+│   ├── register.html          # Student registration form & validation (#1)
+│   └── login.html             # Student login interface & credential check (#2)
+├── resources/                 # Module 2–4: Resource Management & Discovery
+│   ├── upload.html            # Upload academic study materials (#3 — Dev Team 1)
+│   ├── search.html            # Course search & year/dept/type filters (#4 — Dev Team 2)
+│   ├── download_rate.html     # Download study materials & 0–5 star rating (#5 — Dev Team 2)
+│   └── view_resources.html    # Full resource directory & sorting (#6 — Dev Team 2)
+└── docs/                      # Optional: Project Scope & Sprint artifacts
+    └── project-scope.md       # Detailed in-scope, out-of-scope & Definition of Done
 
 9. Contribution
 
