@@ -103,6 +103,7 @@ Additional features and improvements may be introduced in subsequent development
 The repository will be organized as the project develops.
 
 students-resource-sharing-platform/
+
 │
 
 ├── README.md
