@@ -1,4 +1,4 @@
-Students Resource Sharing Platform
+Group 7-University Students Resource Sharing Platform
 
 1. Project Overview
 
